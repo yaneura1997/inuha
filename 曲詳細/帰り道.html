@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+  <!-- =======================================
+       Meta
+  ======================================== -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ページタイトル -->
+  <title>帰り道 | inuha</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&display=swap"
+        rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon"
+        type="image/jpg"
+        href="../image/inuha_favicon.jpg">
+
+</head>
+
+<body>
+
+  <!-- =======================================
+       Header
+  ======================================== -->
+
+  <header class="header">
+
+    <!-- ロゴ -->
+    <a href="../index.html" class="header-home">
+      <span class="logo-main">inuha</span>
+      <span class="logo-sub">OFFICIAL</span>
+    </a>
+
+    <!-- ハンバーガー -->
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- メニュー -->
+    <nav class="hamburger-menu">
+      <a href="../index.html">Home</a>
+      <a href="../profile.html">Profile</a>
+      <a href="../plate.html">Plate</a>
+      <a href="../song.html">Song</a>
+    </nav>
+
+  </header>
+
+
+  <!-- =======================================
+       Main
+  ======================================== -->
+
+  <main class="song-detail">
+
+    <div class="song-detail-inner">
+
+      <!-- ジャケット -->
+      <img
+        src="../image/帰り道_ジャケ写.jpg"
+        alt="帰り道"
+      >
+
+
+      <!-- 楽曲情報 -->
+      <div class="song-info">
+
+        <h1>帰り道</h1>
+
+        <p class="type">
+          Single
+        </p>
+
+        <p class="release">
+          RELEASE 2026.08.30
+        </p>
+
+
+        <!-- クレジット -->
+        <div class="credit">
+
+          <p>
+            <strong>Lyrics</strong>：inuha
+          </p>
+
+          <p>
+            <strong>Music</strong>：inuha
+          </p>
+
+          <p>
+            <strong>Arrangement</strong>：inuha
+          </p>
+
+        </div>
+
+
+        <hr>
+
+
+        <!-- =======================================
+             Track List
+        ======================================== -->
+
+        <div class="track-list">
+
+          <h2>TRACK LIST</h2>
+
+            <!-- 1曲目 -->
+            <div class="track">
+
+              <!-- 歌詞ポップアップ -->
+              <div class="lyrics-popup">
+                <div class="lyrics-text">
+                  帰り道
+
+                  また飲みすぎたみたいだな
+                  ふらふらと歩くいつもの道
+                  窓越しに見えた 2人の特等席
+                  他の誰かが座っていたんだ
+                   
+                  缶ビールで切った指を抑え 
+                  電灯をぼんやり眺め僕は 
+                  いつもと同じ構想練っている
+                  進み続けることをやめたがった 
+                   
+                  きっとそれは君とバイバイしたからで 
+                  きっとそれは僕が格好良くないからで
+                   
+                  あまいあまいあまい 
+                  心は叫ぶのに
+                  いつまでも君の声が聞こえる
+                </div>
+                <button class="lyrics-close" type="button" aria-label="歌詞を閉じる">
+                  ×
+                </button>
+              </div>
+
+
+              <!-- 曲名・ボタン -->
+              <div class="track-head">
+
+                <div class="track-left">
+
+                  <span class="track-title">
+                    01. 帰り道
+                  </span>
+
+                  <!-- 歌詞ボタン -->
+                  <button class="lyrics-toggle" type="button" aria-label="歌詞を表示">
+                    ▤
+                  </button>
+
+                  <!-- 再生ボタン -->
+                  <button class="play" type="button">
+                    ▶
+                  </button>
+
+                </div>
+
+              </div>
+
+
+              <!-- プレイヤー -->
+              <div class="player">
+
+                <span class="current">0:00</span>
+
+                <input
+                  type="range"
+                  class="seek"
+                  value="0"
+                  min="0"
+                  max="100"
+                >
+
+                <span class="duration">0:00</span>
+
+              </div>
+
+
+              <!-- 音源 -->
+              <audio>
+                <source src="../audio/帰り道.m4a">
+              </audio>
+
+            </div>
+
+
+        <!-- Song一覧へ戻る -->
+        <p class="back">
+
+          <a href="../song.html">
+            ← Song一覧へ戻る
+          </a>
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </main>
+
+
+  <!-- =======================================
+       Footer
+  ======================================== -->
+
+  <footer class="footer">
+
+    <p>© inuha</p>
+
+  </footer>
+
+
+  <!-- =======================================
+       JavaScript
+  ======================================== -->
+
+  <script src="../js/menu.js"></script>
+  <script src="../js/player.js"></script>
+
+</body>
+
+</html>
