@@ -1,4 +1,4 @@
-const menus = document.querySelectorAll(".plate-menu a, .song-menu a");
+const menus = document.querySelectorAll(".song-menu a");
 
 menus.forEach(button => {
 
@@ -16,9 +16,7 @@ menus.forEach(button => {
 
     const isSong = menu.classList.contains("song-menu");
 
-    const cards = isSong
-      ? document.querySelectorAll(".song-card")
-      : document.querySelectorAll(".plate-card");
+    const cards = document.querySelectorAll(".song-card");
 
     cards.forEach(card => {
 

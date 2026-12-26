@@ -147,10 +147,8 @@ body {
 /* ---------- Page Layout ---------- */
 
 .profile,
-.plate,
 .song,
-.song-detail,
-.plate-detail {
+.song-detail {
   max-width: 1000px;
   margin: 0 auto;
   padding: 80px 20px;
@@ -159,7 +157,6 @@ body {
 /* ---------- Page Title ---------- */
 
 .profile-title,
-.plate-title,
 .song-title {
   max-width: 1000px;
   margin: 0 auto 40px;
@@ -169,21 +166,17 @@ body {
 }
 
 /* ---------- Filter Menu ---------- */
-
-.plate-menu,
 .song-menu {
   display: flex;
   gap: 40px;
   margin-bottom: 40px;
 }
 
-.plate-menu a,
 .song-menu a {
   color: #363636;
   text-decoration: none;
 }
 
-.plate-menu a.active,
 .song-menu a.active {
   color: #000;
   font-weight: bold;
@@ -192,7 +185,6 @@ body {
 
 /* ---------- Grid ---------- */
 
-.plate-grid,
 .song-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -201,7 +193,6 @@ body {
 
 /* ---------- Card ---------- */
 
-.plate-card,
 .song-card {
   display: block;
   color: #000;
@@ -209,7 +200,6 @@ body {
   transition: .3s;
 }
 
-.plate-card img,
 .song-card img {
   width: 100%;
   aspect-ratio: 1 / 1;
@@ -217,23 +207,19 @@ body {
   border-radius: 8px;
 }
 
-.plate-card img,
 .song-card img {
   transition: .3s;
 }
 
-.plate-card:hover img,
 .song-card:hover img {
   opacity: .75;
 }
 
-.plate-card h2,
 .song-card h2 {
   margin: 15px 0 5px;
   font-size: 30px;
 }
 
-.plate-card p,
 .song-card p {
   margin: 0;
   color: #363636;
@@ -302,36 +288,6 @@ body {
 }
 
 .song-info h1 {
-  margin: 0;
-  font-size: 24px;
-}
-
-
-/* ========================================
-   Plate Detail
-======================================== */
-
-.plate-detail-inner {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 40px;
-}
-
-.plate-detail img {
-  width: 500px;
-  max-width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  border-radius: 8px;
-}
-
-.plate-info {
-  width: 500px;
-  max-width: 100%;
-}
-
-.plate-info h1 {
   margin: 0;
   font-size: 24px;
 }
@@ -724,25 +680,20 @@ body {
   /* ---------- Common ---------- */
 
   .profile,
-  .plate,
   .song,
-  .song-detail,
-  .plate-detail{
+  .song-detail{
     padding:40px 20px;
   }
 
-  .plate-title,
   .song-title,
   .profile-title{
     font-size:42px;
   }
 
-  .plate-grid,
   .song-grid{
     grid-template-columns:1fr;
   }
 
-  .plate-menu,
   .song-menu{
     flex-wrap:wrap;
     gap:20px;
@@ -778,13 +729,11 @@ body {
 
   /* ---------- Detail ---------- */
 
-  .song-detail img,
-  .plate-detail img{
+  .song-detail img{
     width:100%;
   }
 
-  .song-info,
-  .plate-info{
+  .song-info{
     width:100%;
   }
 
