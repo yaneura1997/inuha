@@ -538,49 +538,21 @@ body {
    SNS
 ======================================== */
 
-.sns-zone {
-  padding: 60px 20px;
-  background: #000;
-  color: #ffe600;
-}
-
-.sns-title {
-  margin-bottom: 40px;
-  text-align: center;
-  letter-spacing: .2em;
-}
-
 .sns-icons {
   display: flex;
   justify-content: center;
-  gap: 30px;
+  gap: 15px;
 }
 
 .sns-icons a {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
-  width: 60px;
-  height: 60px;
-
   color: #ffe600;
   text-decoration: none;
-
-  border: 1px solid #ffe600;
-
   transition: .3s;
 }
 
-.sns-icons a:hover {
-  background: #ffe600;
-  color: #000;
-}
-
 .sns-icons i {
-  font-size: 24px;
+  font-size: 12px;
 }
-
 
 /* ========================================
    Footer
